@@ -1,0 +1,63 @@
+
+
+1.java Introduction
+==================
+1.java is a popular programming language.
+2.Father of java is James gosling.
+3.Java 1st verison (1.0) was introduced by Sunmicrosystem in 1996.
+4.At present java was owned by oracle corporation.
+
+
+java was technically divided into 3 parts
+=========================================
+1.j2se
+2.j2ee
+3.j2me
+
+1.j2se
+======
+1.j2se stands for java 2 standard edition.
+2.In j2se we will learn java fundamentals.
+3.By using j2se we will develop standalone/desktop/window based App
+
+2.j2ee
+======
+1.j2ee stands for java 2 enterprise edition.
+2.In j2ee we will learn server side programming.
+3.By using j2ee we will develop enterprise/distributed app.
+
+3.j2me
+======
+1.j2me stands for java 2 micro edition.
+2.In j2me we will learn micro side programming.
+3.By using j2me we will develop mobile based App
+
+Basic java program syntax
+=========================
+class ClassName
+{
+	public static void main(String[] args)
+	{
+	--------------------------------
+	statements
+	---------------------------------
+	}
+}
+
+class Demo
+{
+	public static void main(String[] args)
+	{
+		System.out.println("welcome to java");
+	
+	}
+}
+
+welcome to java
+
+
+
+
+
+
+           

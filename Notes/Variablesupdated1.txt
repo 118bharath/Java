@@ -1,0 +1,76 @@
+Variables
+=========
+1.A variable is a container.
+2.The purpose of variable is to store operand(value,variable,expression).
+3.variable declaration
+  datatype varname;==========>variable declaration
+  varname=value==============>assigning
+
+   int a;
+   a=5;
+4.variable Initialization
+  datatype varname=value;
+   int a=2;
+
+5.int a=5=======>value
+6.int b=a========>variable
+7.int c=6+3======>expression
+
+Rules
+=====
+1.A variable must be a alphabet (lowercase)(a-z),UpperCase(A-Z) ,Digit(0-9) and special symbols
+ (_,$).
+2.A variable 1st letter must not starts with digit(0-9).
+3.A variable does not allow special symbols except(_ $).
+4.Keywords must not use as variables.
+5.Variable size is unlimited but according to industry standards donot use variable size more
+ than 16 digits.
+6.Variable is case sensitive.
+7.true and false are not keywords but donot use as variables.
+
+Examples
+========
+1.int  abcB12_$=10;=====>valid
+2.int  1ba=10;==========>invalid
+3.int   a*5=10;=========>invalid
+4.int  a@b=9;===========>invalid
+5.int  _ab=10;=========>valid
+
+
+Identifiers
+===========
+1.Identifier is a one type of variable.
+2.The purpose of identifier is to identify package,subpackge,class,interface,method.....
+
+package
+=======
+1.package must be written in lowercase.
+2.A package before there is no dot(.) then that is called package.
+3.A package before there is  dot(.) then that is called subpackage.
+
+class
+=====
+A class 1st letter must starts with capital from each word onwards.
+
+interface
+=====
+A interface 1st letter must starts with capital from  each word onwards.
+
+
+Method
+=====
+A method 1st letter must starts with capital from second word onwards and ends with().
+
+
+Examples
+========
+1.java.lang=====>java(package)  lang(sub package)
+2.java.io=======>java(package)  io(sub package)
+3.java.util.Arrays==>java(package) util(subpackage) Arrays(class)
+4.LinkedList======>class
+5.lastIndexOf()===>method
+6.List============>interface
+7.Set=============>interface
+8.Map=============>interface
+9.Comparator======>interface
+10.Comparable=====>interface

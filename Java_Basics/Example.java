@@ -1,23 +1,27 @@
+class Solution{
+    public int numWaterBottles(int numBottles,int numExchange){
+        int ans=0;
+        int res=numBottles/numExchange;
+        if(res==1){
+            return numBottles+1;
+        }
+        else{
+            while (res>1) {
+                ans=numBottles+res;
+                res=numBottles/numExchange;
+            }
+        }
+        return ans;
+    }
+}
+
 public class Example {
     public static void main(String[] args) {
-        int n=3;
-        int m=3;
-
-        int[][] arr=new int[n][m];
-        int it=1;
-
-        for(int i=0;i<n;i++){
-            for(int j=0;j<m;j++){
-                arr[i][j]=it;
-                it++;
-            }
-        }
-
-        for(int i=0;i<arr.length;i++){
-            for(int j=0;j<arr[i].length;j++){
-                System.out.print(arr[i][j] + " ");
-            }
-            System.out.println();
-        }
-    } 
+        int numBottles=9;
+        int numExchange=3;
+        Solution s1=new Solution();
+        int result=s1.numWaterBottles(numBottles, numExchange);
+        System.out.println(result);
+        System.out.println(Integer.SIZE);
+    }
 }

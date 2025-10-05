@@ -1,3 +1,4 @@
+package Arrays;
 // passing function to change element in array
 public class Arrays {
     static void change(int[] arr){
