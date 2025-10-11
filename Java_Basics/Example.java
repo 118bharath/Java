@@ -1,27 +1,34 @@
-class Solution{
-    public int numWaterBottles(int numBottles,int numExchange){
-        int ans=0;
-        int res=numBottles/numExchange;
-        if(res==1){
-            return numBottles+1;
-        }
-        else{
-            while (res>1) {
-                ans=numBottles+res;
-                res=numBottles/numExchange;
-            }
-        }
-        return ans;
-    }
-}
+import java.util.HashMap;
+import java.util.Scanner;
 
-public class Example {
+class Example{
     public static void main(String[] args) {
-        int numBottles=9;
-        int numExchange=3;
-        Solution s1=new Solution();
-        int result=s1.numWaterBottles(numBottles, numExchange);
-        System.out.println(result);
-        System.out.println(Integer.SIZE);
-    }
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int[] arr=new int[n];
+        for(int i=0;i<n;i++){
+            arr[i]=sc.nextInt();
+        }
+
+        HashMap<Integer, Integer> mp=new HashMap<>();
+        for(int j=0;j<n;j++){
+            int key=arr[j];
+            int freq=0;
+            if(mp.containsKey(key)) freq = mp.get(key);
+            freq++;
+            mp.put(key,freq);
+        }
+
+        for(int key:arr){
+            if(mp.containsKey(key)) System.out.println(mp.get(key));
+        }
+
+        // int q=sc.nextInt();
+        // while(q-- > 0){
+        //     int number=sc.nextInt();
+        //     if(mp.containsKey(number)) System.out.println(mp.get(number));
+        //     else System.out.println(0);
+        // }
+        sc.close();
+    }   
 }
