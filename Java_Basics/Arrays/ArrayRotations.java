@@ -87,8 +87,7 @@ public class ArrayRotations {
         // KArrayRotations k1=new KArrayRotations();
         // int[] res=k1.optimalSolution(arr, 3);
         System.out.println(Arrays.toString(ans));
-        System.out.println(Short.MIN_VALUE);
-        System.out.println(Short.MAX_VALUE);
+        System.out.println(3%7);
         // System.out.println(Arrays.toString(res));
     }
 }

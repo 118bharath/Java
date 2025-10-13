@@ -1,17 +1,30 @@
 package Arrays;
 
 import java.util.ArrayList;
+import java.util.Set;
+import java.util.HashSet;
 
 public class Duplicates {
-    ArrayList<Integer> betterApproach(int[] arr){
-        ArrayList<Integer> res=new ArrayList<>();
-        for(int i=0;i<arr.length-1;i++){
-            int j =i+1;
-            if(arr[i]!=arr[j]){
-                res.add(arr[i]);
+
+    //TIme complexity is O(N log N) space COmplexity is O(set);
+    public Set<Integer> bruteForce(int[] arr){
+        Set<Integer> nums=new HashSet<>();
+        for(int i=0;i<arr.length;i++){
+            nums.add(arr[i]);
+        }
+        return nums;
+    }
+
+    //Time Complexity is O(N) adn space Complexity is O(1)
+    int betterApproach(int[] arr){
+        int i=0;
+        for(int j=1;j<arr.length;i++){
+            if(arr[j]!=arr[i]){
+                arr[i+1]=arr[j];
+                i++;
             }
         }
-        return res;
+        return i+1;
     }
 
     public static void main(String[] args) {
