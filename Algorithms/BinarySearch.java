@@ -1,6 +1,6 @@
 package Algorithms;
+public class BinarySearch {
 
-class CeilingNum{
     //cieling is a smallest element in an array which is greater or equals to target number.
     public static int ceilingNum(int[] arr, int  target){
         int start=0;
@@ -26,13 +26,51 @@ class CeilingNum{
         }
         return arr[start];
     }
-}
 
+    //floor is a greatest element in an array which is less than   or equals to target number.
+    public static int FloorNum(int[] arr, int  target){
+        int start=0;
+        int end=arr.length-1;
 
+        // But what if the target is greater than the greatest number in an array
+        if(target>arr[arr.length-1]){
+            return -1;
+        }
 
-public class BinarySearch {
+        while(start<=end){
+            int mid=start+(end-start)/2;
 
-    static int binarySearch(int[] arr, int target){
+            if(target<arr[mid]){
+                end=mid-1;
+            }
+            else if (target>arr[mid]){
+                start=mid+1;
+            }
+            else{
+                return mid;
+            }
+        }
+        return arr[end];
+    }
+
+    public static int smallestLetter(char[] arr, char target){
+        int start=0, end=arr.length-1;
+
+        while(start<=end){
+            int mid=start+(end-start)/2;
+
+            if(target<arr[mid]){
+                end=mid-1;
+            }
+
+            else if(target>arr[mid]){
+                start=mid+1;
+            }
+        }
+        return arr[start]%arr.length;
+    }
+
+    public static int binarySearch(int[] arr, int target){
         int start=0;
         int end=arr.length-1;
 
@@ -70,9 +108,8 @@ public class BinarySearch {
     public static void main(String[] args) {
         int[] arr={-18,-12,-4,2,3,4,16,30,35,45,60};
         int target=18;
-        // int ans=binarySearch(arr, target);
-        int res=CeilingNum.ceilingNum(arr, target);
-        System.out.println("ceiling of " + target + " found at index number : " + res);
+        int result=ceilingNum(arr,target);
+        System.out.println(result);
     }
 }
 
