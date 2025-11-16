@@ -1,0 +1,64 @@
+sai bharath vemula
+public class Example extends Thread {
+
+    // @Override
+    // public void run(){
+    //     for(int i=0;i<=10;i++){
+    //         System.out.println("Child Thread user defiend");
+    //     }
+    // }
+
+    public static void main(String[] args) {
+        System.out.println(Thread.currentThread().getName());
+        Thread.currentThread().setName("Bharath Thread");
+        System.out.println(Thread.currentThread().getName());
+
+        // Example e1=new Example();
+        // Thread t1=new Thread(e1);
+        // t1.start();
+
+        // for(int i=0;i<=10;i++){
+        //     System.out.println("Main Thread user defiend");
+        // }
+    }
+}
+
+class ClassRoom{
+
+//     synchronized void takeClass(String faculty){
+//         for(int i=0;i<=10;i++){
+//             System.out.println(i + " class taken by " + faculty);
+//             try{
+//                 Thread.sleep(1000);
+//             }
+//             catch(Exception e){}
+//         }
+//     }
+// }
+
+// class UserThread extends Thread{
+//     String faculty;
+//     ClassRoom c1;
+//     UserThread(String faculty, ClassRoom c1){
+//         this.faculty=faculty;
+//         this.c1=c1;
+//     }
+
+//     public void run(){
+//         c1.takeClass(faculty);
+//     }
+// }
+
+// class Example{
+
+//     public static void main(String[] args) {
+//         ClassRoom result=new ClassRoom();
+
+//         UserThread u1=new UserThread("Bharath", result);
+//         u1.start();
+//         UserThread u2=new UserThread("sai", result);
+//         u2.start();
+//         UserThread u3=new UserThread("kushulu", result);
+//         u3.start();
+//     }
+// }
